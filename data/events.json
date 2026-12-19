@@ -103,14 +103,13 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "光州特色活动",
       "ops": {
-        "score": 2,
+        "score": 1,
         "hot": false,
         "reasons": [
-          "持续297天",
-          "近期新增"
+          "持续297天"
         ],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
@@ -4052,266 +4051,6 @@
         "reasons": [
           "持续31天"
         ],
-        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
-        "categoryVersion": 5
-      }
-    },
-    {
-      "id": "a7961d3f715e",
-      "title": "全南光州统一特色城市歌剧团“创意歌剧”第22次定期演出",
-      "titleOriginal": "전남광주통합특별시립오페라단 제22회 정기공연 '창작오페라 <용아>'",
-      "category": "local",
-      "city": "光州",
-      "startDate": "2026-08-21",
-      "endDate": "2026-08-21",
-      "venue": "",
-      "address": "光州, South Korea",
-      "sourceName": "光州艺术殿堂",
-      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0101&boper=view&bnum=10081",
-      "sourceType": "culture",
-      "tags": [],
-      "firstSeen": "2026-09-15",
-      "lastSeen": "2026-09-19",
-      "isNew": false,
-      "titleZh": "全南光州统一特色城市歌剧团“创意歌剧”第22次定期演出",
-      "ops": {
-        "score": 0,
-        "hot": false,
-        "reasons": [],
-        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
-        "categoryVersion": 5
-      }
-    },
-    {
-      "id": "908147003497",
-      "title": "(点击预览)",
-      "titleOriginal": "상세보기",
-      "category": "local",
-      "city": "光州",
-      "startDate": "2026-08-21",
-      "endDate": "2026-08-21",
-      "venue": "",
-      "address": "光州, South Korea",
-      "sourceName": "光州艺术殿堂",
-      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0101&boper=view&bnum=10081",
-      "sourceType": "culture",
-      "tags": [],
-      "firstSeen": "2026-09-15",
-      "lastSeen": "2026-09-19",
-      "isNew": false,
-      "titleZh": "(点击预览)",
-      "ops": {
-        "score": 0,
-        "hot": false,
-        "reasons": [],
-        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
-        "categoryVersion": 5
-      }
-    },
-    {
-      "id": "e5f6237557df",
-      "title": "预订",
-      "titleOriginal": "예매하기",
-      "category": "local",
-      "city": "光州",
-      "startDate": "2026-08-21",
-      "endDate": "2026-08-21",
-      "venue": "",
-      "address": "光州, South Korea",
-      "sourceName": "光州艺术殿堂",
-      "sourceUrl": "https://gjart.gwangju.go.kr/#",
-      "sourceType": "culture",
-      "tags": [],
-      "firstSeen": "2026-09-15",
-      "lastSeen": "2026-09-19",
-      "isNew": false,
-      "titleZh": "预订",
-      "ops": {
-        "score": 0,
-        "hot": false,
-        "reasons": [],
-        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
-        "categoryVersion": 5
-      }
-    },
-    {
-      "id": "e999376478d2",
-      "title": "城市剧团《哈姆雷特》第27届定期演出的试镜候选人公告",
-      "titleOriginal": "시립극단 제27회 정기공연 <햄릿> 오디션 합격자 공고",
-      "category": "local",
-      "city": "光州",
-      "startDate": "2026-08-21",
-      "endDate": "2026-08-21",
-      "venue": "",
-      "address": "光州, South Korea",
-      "sourceName": "光州艺术殿堂",
-      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0601&boper=view&bnum=10206",
-      "sourceType": "culture",
-      "tags": [],
-      "firstSeen": "2026-09-15",
-      "lastSeen": "2026-09-15",
-      "isNew": false,
-      "titleZh": "城市剧团《哈姆雷特》第27届定期演出的试镜候选人公告",
-      "ops": {
-        "score": 0,
-        "hot": false,
-        "reasons": [],
-        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
-        "categoryVersion": 5
-      }
-    },
-    {
-      "id": "13e3aac320b4",
-      "title": "09.04关于更正2026年市立芭蕾舞团“胡桃夹子”招募儿童表演的公告",
-      "titleOriginal": "09.04 2026년 시립발레단 '호두까기 인형' 공연 어린이 객원 모집 정정 공고",
-      "category": "local",
-      "city": "光州",
-      "startDate": "2026-08-21",
-      "endDate": "2026-08-21",
-      "venue": "",
-      "address": "光州, South Korea",
-      "sourceName": "光州艺术殿堂",
-      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0601&boper=view&bnum=10174",
-      "sourceType": "culture",
-      "tags": [],
-      "firstSeen": "2026-09-15",
-      "lastSeen": "2026-09-15",
-      "isNew": false,
-      "titleZh": "09.04关于更正2026年市立芭蕾舞团“胡桃夹子”招募儿童表演的公告",
-      "ops": {
-        "score": 0,
-        "hot": false,
-        "reasons": [],
-        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
-        "categoryVersion": 5
-      }
-    },
-    {
-      "id": "6da54833870e",
-      "title": "09.04关于招募儿童参加2026年市立芭蕾舞团“胡桃夹子”表演的公告",
-      "titleOriginal": "09.04 2026년 시립발레단 '호두까기 인형' 공연 어린이 객원 모집 공고",
-      "category": "local",
-      "city": "光州",
-      "startDate": "2026-08-21",
-      "endDate": "2026-08-21",
-      "venue": "",
-      "address": "光州, South Korea",
-      "sourceName": "光州艺术殿堂",
-      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0601&boper=view&bnum=10171",
-      "sourceType": "culture",
-      "tags": [],
-      "firstSeen": "2026-09-15",
-      "lastSeen": "2026-09-15",
-      "isNew": false,
-      "titleZh": "09.04关于招募儿童参加2026年市立芭蕾舞团“胡桃夹子”表演的公告",
-      "ops": {
-        "score": 0,
-        "hot": false,
-        "reasons": [],
-        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
-        "categoryVersion": 5
-      }
-    },
-    {
-      "id": "0508fbe12317",
-      "title": "09.02城市剧团《哈姆雷特》第二十七届例行演出试镜公告",
-      "titleOriginal": "09.02 시립극단 제27회 정기공연 <햄릿> 오디션 재공고",
-      "category": "local",
-      "city": "光州",
-      "startDate": "2026-08-21",
-      "endDate": "2026-08-21",
-      "venue": "",
-      "address": "光州, South Korea",
-      "sourceName": "光州艺术殿堂",
-      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0601&boper=view&bnum=10167",
-      "sourceType": "culture",
-      "tags": [],
-      "firstSeen": "2026-09-15",
-      "lastSeen": "2026-09-15",
-      "isNew": false,
-      "titleZh": "09.02城市剧团《哈姆雷特》第二十七届例行演出试镜公告",
-      "ops": {
-        "score": 0,
-        "hot": false,
-        "reasons": [],
-        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
-        "categoryVersion": 5
-      }
-    },
-    {
-      "id": "8bbf5317d4ad",
-      "title": "09.01 2027年上半年全南光州综合特色城市艺术中心……",
-      "titleOriginal": "09.01 2027년 상반기 전남광주통합특별시예술의전당 공연장 정기대관 사용예약...",
-      "category": "local",
-      "city": "光州",
-      "startDate": "2026-08-21",
-      "endDate": "2026-08-21",
-      "venue": "",
-      "address": "光州, South Korea",
-      "sourceName": "光州艺术殿堂",
-      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0601&boper=view&bnum=10160",
-      "sourceType": "culture",
-      "tags": [],
-      "firstSeen": "2026-09-15",
-      "lastSeen": "2026-09-15",
-      "isNew": false,
-      "titleZh": "09.01 2027年上半年全南光州综合特色城市艺术中心……",
-      "ops": {
-        "score": 0,
-        "hot": false,
-        "reasons": [],
-        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
-        "categoryVersion": 5
-      }
-    },
-    {
-      "id": "f273c01d406a",
-      "title": "08.20城市剧院公司《哈姆雷特》第二十七届认购表演试演通知",
-      "titleOriginal": "08.20 시립극단 제27회 정기공연 <햄릿> 오디션 공고",
-      "category": "local",
-      "city": "光州",
-      "startDate": "2026-08-21",
-      "endDate": "2026-08-21",
-      "venue": "",
-      "address": "光州, South Korea",
-      "sourceName": "光州艺术殿堂",
-      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0601&boper=view&bnum=10146",
-      "sourceType": "culture",
-      "tags": [],
-      "firstSeen": "2026-09-15",
-      "lastSeen": "2026-09-15",
-      "isNew": false,
-      "titleZh": "08.20城市剧院公司《哈姆雷特》第二十七届认购表演试演通知",
-      "ops": {
-        "score": 0,
-        "hot": false,
-        "reasons": [],
-        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
-        "categoryVersion": 5
-      }
-    },
-    {
-      "id": "18244162feb1",
-      "title": "绩效时间表",
-      "titleOriginal": "공연일정",
-      "category": "local",
-      "city": "光州",
-      "startDate": "2026-08-21",
-      "endDate": "2026-08-21",
-      "venue": "",
-      "address": "光州, South Korea",
-      "sourceName": "光州艺术殿堂",
-      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0101",
-      "sourceType": "culture",
-      "tags": [],
-      "firstSeen": "2026-09-15",
-      "lastSeen": "2026-09-15",
-      "isNew": false,
-      "titleZh": "绩效时间表",
-      "ops": {
-        "score": 0,
-        "hot": false,
-        "reasons": [],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
       }
@@ -8807,6 +8546,42 @@
       }
     },
     {
+      "id": "biff-2026-main",
+      "title": "第31届釜山国际电影节",
+      "titleZh": "第31届釜山国际电影节",
+      "titleOriginal": "제31회 부산국제영화제",
+      "category": "festival",
+      "city": "釜山",
+      "startDate": "2026-09-11",
+      "endDate": "2026-09-11",
+      "venue": "电影殿堂等釜山市内场馆",
+      "address": "Busan Cinema Center, Busan, South Korea",
+      "sourceName": "釜山国际电影节 BIFF",
+      "sourceUrl": "https://biff.kr/kor/",
+      "sourceType": "official",
+      "tags": [
+        "BIFF",
+        "电影节",
+        "国际盛典"
+      ],
+      "firstSeen": "2026-09-09",
+      "lastSeen": "2026-12-19",
+      "isNew": false,
+      "verified": true,
+      "verifiedAt": "2026-09-09",
+      "ops": {
+        "score": 5,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "大型节庆/盛典",
+          "官方/票务已核验"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
       "id": "7b6fd8785ae0",
       "title": "放大屏幕",
       "titleOriginal": "화면확대",
@@ -11743,42 +11518,6 @@
         "hot": false,
         "reasons": [],
         "accessNote": "机场位于金海，但运营目的地通常按釜山判断",
-        "categoryVersion": 5
-      }
-    },
-    {
-      "id": "biff-2026-main",
-      "title": "第31届釜山国际电影节",
-      "titleZh": "第31届釜山国际电影节",
-      "titleOriginal": "제31회 부산국제영화제",
-      "category": "festival",
-      "city": "釜山",
-      "startDate": "2026-09-15",
-      "endDate": "2026-09-15",
-      "venue": "电影殿堂等釜山市内场馆",
-      "address": "Busan Cinema Center, Busan, South Korea",
-      "sourceName": "釜山国际电影节 BIFF",
-      "sourceUrl": "https://biff.kr/kor/",
-      "sourceType": "official",
-      "tags": [
-        "BIFF",
-        "电影节",
-        "国际盛典"
-      ],
-      "firstSeen": "2026-09-09",
-      "lastSeen": "2026-12-17",
-      "isNew": false,
-      "verified": true,
-      "verifiedAt": "2026-09-09",
-      "ops": {
-        "score": 5,
-        "hot": true,
-        "reasons": [
-          "中国直飞城市",
-          "大型节庆/盛典",
-          "官方/票务已核验"
-        ],
-        "accessNote": "中国直飞配置：是（建议定期核验航季）",
         "categoryVersion": 5
       }
     },
@@ -41907,7 +41646,7 @@
       "sourceType": "tour",
       "tags": [],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "[玩乐要点班] 动手动脑自然探索「折纸」1（周六 10:00 · 11:00）2026年10月3日~2026年12月26日",
       "ops": {
@@ -50169,7 +49908,7 @@
         "金高银"
       ],
       "firstSeen": "2026-09-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "verified": true,
       "titleZh": "演员之家： Kim Go · eun",
@@ -50203,7 +49942,7 @@
         "金敏荷"
       ],
       "firstSeen": "2026-09-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "verified": true,
       "titleZh": "演员之家： Kim Min · ha",
@@ -52035,7 +51774,7 @@
         "柳承龙"
       ],
       "firstSeen": "2026-09-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "verified": true,
       "titleZh": "演员之家： Ryu Seung · ryong",
@@ -52069,7 +51808,7 @@
         "朱智勋"
       ],
       "firstSeen": "2026-09-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "verified": true,
       "titleZh": "演员之家： Joo Hoon Joo",
@@ -54622,7 +54361,7 @@
         "申敏儿"
       ],
       "firstSeen": "2026-09-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "verified": true,
       "titleZh": "演员之家： Min · Ah Shin",
@@ -79867,7 +79606,7 @@
       "sourceType": "tour",
       "tags": [],
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "ACT 节 2026媒体立面2026.10.23 ~ 2026.12.31",
       "ops": {
@@ -90376,7 +90115,7 @@
       "sourceType": "tour",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "2026年西面灯光节 2026年10月29日~2027年2月14日",
       "ops": {
@@ -103915,7 +103654,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "< [Picture Book Garden 1937] 2026主题展览策划与施工服务>提案...",
       "ops": {
@@ -122692,7 +122431,7 @@
       "sourceType": "tour",
       "tags": [],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "[套餐] ACC早午餐音乐会 Plus 2026年11月14日~2026年12月23日",
       "ops": {
@@ -122806,7 +122545,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "活动直旨涂鸦云里团街节〈记录我自己〉2026 · 11 · 14 ~ 2026 · 11 · 14忠清北道清州市兴德区兴德路 148 · 1 清州云里团街一带",
       "ops": {
@@ -132063,7 +131802,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "传承活动2026年11月19日~2026年11月19日清州艺术殿堂小剧场",
       "ops": {
@@ -136053,14 +135792,12 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "光州特色活动",
       "ops": {
-        "score": 1,
+        "score": 0,
         "hot": false,
-        "reasons": [
-          "近期新增"
-        ],
+        "reasons": [],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
       }
@@ -136081,14 +135818,12 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "光州特色活动",
       "ops": {
-        "score": 1,
+        "score": 0,
         "hot": false,
-        "reasons": [
-          "近期新增"
-        ],
+        "reasons": [],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
       }
@@ -137096,7 +136831,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "金海特色活动",
       "ops": {
@@ -145021,7 +144756,7 @@
       "sourceType": "tour",
       "tags": [],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "进行中 儿童历史科学体验馆 中区儿童历史科学体验馆 2026年圣诞节特别活动邀请函 活动期间丨2026年11月25日 · 2026年12月25日",
       "ops": {
@@ -146616,7 +146351,7 @@
       "sourceType": "tour",
       "tags": [],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "【场馆租赁演出】烛光音乐会（8 · 12月）2026年11月26日~2026年12月25日",
       "ops": {
@@ -150113,7 +149848,7 @@
       "sourceType": "tour",
       "tags": [],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "正在进行蔚山大公园蔚山圣诞市场节26.11.27 ~ 26.12.26",
       "ops": {
@@ -151960,7 +151695,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "活动2026文化年书籍<认识诗歌，图片>书籍音乐会2026 · 11 · 28 ~ 2026 · 11 · 28忠北道办事处多功能厅",
       "ops": {
@@ -152656,7 +152391,7 @@
       "sourceType": "tour",
       "tags": [],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "第13届海云台灯光节 2026年11月28日~2027年1月10日",
       "ops": {
@@ -152886,7 +152621,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "演出《四季重奏》，马克斯·里希特2026年11月28日~2026年11月28日忠北创新城综合创新中心",
       "ops": {
@@ -152914,7 +152649,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "活动国立清州海洋科学馆市民参与型融合学术活动【通往大海的故事】2026年11月28日~2026年11月28日国立清州海洋科学馆地下一层大礼堂",
       "ops": {
@@ -156920,7 +156655,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "查看更多",
       "ops": {
@@ -159012,9 +158747,9 @@
       }
     },
     {
-      "id": "5861726a9273",
-      "title": "釜山特色活动",
-      "titleOriginal": "지원공모2027년도 부산문화예술지원사업 현장조사(모니터링) 운영 용역 제안서 평가위원 후보자 모집",
+      "id": "9321c1fc3c74",
+      "title": "资助征集[公告] 2027年釜山文化艺术教育资助项目征集公告",
+      "titleOriginal": "지원공모[공고] 2027 부산문화예술교육 지원사업 공모 안내",
       "category": "local",
       "city": "釜山",
       "startDate": "2026-12-03",
@@ -159022,13 +158757,13 @@
       "venue": "",
       "address": "釜山, South Korea",
       "sourceName": "釜山文化财团",
-      "sourceUrl": "https://www.bscf.or.kr/view.do?no=1010&pgMode=show&pbancSn=2479",
+      "sourceUrl": "https://www.bscf.or.kr/view.do?no=1010&pgMode=show&pbancSn=2483",
       "sourceType": "culture",
       "tags": [],
-      "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
       "isNew": true,
-      "titleZh": "釜山特色活动",
+      "titleZh": "资助征集[公告] 2027年釜山文化艺术教育资助项目征集公告",
       "ops": {
         "score": 3,
         "hot": false,
@@ -159041,52 +158776,23 @@
       }
     },
     {
-      "id": "b274ec5a8600",
-      "title": "釜山特色活动",
-      "titleOriginal": "입찰공고[공고] 2027년 감만창의문화촌 청소경비 용역 입찰 공고",
+      "id": "413f30c199b6",
+      "title": "[D.O.C(Dance On the CATs)] 这个阵容是真的吗？从评委到釜山舞者，全员出动！",
+      "titleOriginal": "[D.O.C(Dance On the CATs)] 이 라인업 실화? 져지부터 부산 댄서들까지 총출동!",
       "category": "local",
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "",
-      "address": "釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
-      "sourceUrl": "https://www.bscf.or.kr/view.do?no=1011&pgMode=show&pbancSn=2480",
+      "sourceUrl": "https://www.youtube.com/watch?v=9rDOMt9Xti0",
       "sourceType": "culture",
       "tags": [],
-      "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
       "isNew": true,
-      "titleZh": "釜山特色活动",
-      "ops": {
-        "score": 3,
-        "hot": false,
-        "reasons": [
-          "中国直飞城市",
-          "近期新增"
-        ],
-        "accessNote": "中国直飞配置：是（建议定期核验航季）",
-        "categoryVersion": 5
-      }
-    },
-    {
-      "id": "b88e83190cf6",
-      "title": "釜山特色活动",
-      "titleOriginal": "[인디 워 홀 Vol.2 어썸] 온 가족이 함께 즐기는 사상 최고의 쇼!",
-      "category": "local",
-      "city": "釜山",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
-      "sourceName": "釜山文化财团",
-      "sourceUrl": "https://www.youtube.com/watch?v=_uogLIQbkQU",
-      "sourceType": "culture",
-      "tags": [],
-      "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
-      "isNew": true,
-      "titleZh": "釜山特色活动",
+      "titleZh": "[D.O.C(Dance On the CATs)] 这个阵容是真的吗？从评委到釜山舞者，全员出动！",
       "ops": {
         "score": 3,
         "hot": false,
@@ -159156,6 +158862,90 @@
       }
     },
     {
+      "id": "5861726a9273",
+      "title": "釜山特色活动",
+      "titleOriginal": "지원공모2027년도 부산문화예술지원사업 현장조사(모니터링) 운영 용역 제안서 평가위원 후보자 모집",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-03",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "釜山文化财团",
+      "sourceUrl": "https://www.bscf.or.kr/view.do?no=1010&pgMode=show&pbancSn=2479",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
+      "isNew": false,
+      "titleZh": "釜山特色活动",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "中国直飞城市"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "b274ec5a8600",
+      "title": "釜山特色活动",
+      "titleOriginal": "입찰공고[공고] 2027년 감만창의문화촌 청소경비 용역 입찰 공고",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-03",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "釜山文化财团",
+      "sourceUrl": "https://www.bscf.or.kr/view.do?no=1011&pgMode=show&pbancSn=2480",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
+      "isNew": false,
+      "titleZh": "釜山特色活动",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "中国直飞城市"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "b88e83190cf6",
+      "title": "釜山特色活动",
+      "titleOriginal": "[인디 워 홀 Vol.2 어썸] 온 가족이 함께 즐기는 사상 최고의 쇼!",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-03",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
+      "sourceName": "釜山文化财团",
+      "sourceUrl": "https://www.youtube.com/watch?v=_uogLIQbkQU",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
+      "isNew": false,
+      "titleZh": "釜山特色活动",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "中国直飞城市"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
       "id": "f2571551d0d0",
       "title": "釜山特色活动",
       "titleOriginal": "입찰공고2027년도 부산문화예술지원사업 현장조사(모니터링) 운영 용역 입찰 공고",
@@ -159170,7 +158960,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
@@ -159198,7 +158988,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
@@ -159219,14 +159009,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.youtube.com/watch?v=OmM6LPmUYVk",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
@@ -159247,14 +159037,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.youtube.com/watch?v=Z5BIXRVUl9U",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
@@ -159282,7 +159072,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "活动资讯[活动] 2026 B · ARTs FESTA",
       "ops": {
@@ -159310,7 +159100,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "活动资讯【成果分享会】2026年釜山艺术教育，展望未来。",
       "ops": {
@@ -159422,7 +159212,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "招标公告（重新公告）釜山文化财团主金库指定招标公告结果",
       "ops": {
@@ -159478,7 +159268,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "活动资讯[展览] Open Circuit 釜山 Open Lab《Circuit Surfer》",
       "ops": {
@@ -159562,7 +159352,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "活动资讯[活动] 2026年红堤艺术中心文化艺术项目《红堤感官 · 建造愿望之家》报名",
       "ops": {
@@ -159646,7 +159436,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "活动资讯[活动] <2026年釜山国际表演艺术市场（BPAM）成果分享会>举办及报名指南（至12月4日）",
       "ops": {
@@ -159674,7 +159464,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "活动资讯[展览] 2026 红醍艺术中心驻地艺术家 ∑Mmm（Eum）展 6 · SAMO「隐形」 （须照寿 · STEALTH）",
       "ops": {
@@ -159723,14 +159513,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/index.do",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山文化财团",
       "ops": {
@@ -159751,14 +159541,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/main.do#n",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "主要业务",
       "ops": {
@@ -159779,14 +159569,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/main.do#n",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "空间介绍",
       "ops": {
@@ -159807,14 +159597,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/main.do#n",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "征集·参与",
       "ops": {
@@ -159835,14 +159625,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/main.do#n",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "基金会新闻",
       "ops": {
@@ -159863,14 +159653,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/main.do#n",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "开放广场",
       "ops": {
@@ -159891,14 +159681,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/main.do#n",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "基金会简介",
       "ops": {
@@ -159919,14 +159709,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/main.do#n",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "信息公开",
       "ops": {
@@ -159954,7 +159744,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "活动资讯[展览] 2026 红堤艺术中心驻地艺术家 ∑Mmm（Eum）展 5 · 郑在妍《Wires》",
       "ops": {
@@ -159982,7 +159772,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "活动资讯[展览] 2026 CATs 思想印记站 [B · SIDE：碎片、方块]",
       "ops": {
@@ -160010,7 +159800,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "活动资讯[展览] 韩城1918项目成果展 2 社区 co.nnmunity · 桌节点 Table Node",
       "ops": {
@@ -160038,7 +159828,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "活动资讯[展览] 汉城1918项目成果展 3 娜娜与菲利克斯 Nana & Felix · 独眼巨人的抒情诗 Ballad of the Cyclops",
       "ops": {
@@ -160066,7 +159856,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "征集支持 [常年征集] 艺术家咨询匹配 <Eye Contact> 征集参与艺术家",
       "ops": {
@@ -160094,7 +159884,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "资助征集【公告】征集参与保障艺术家权利合作项目的团体",
       "ops": {
@@ -160122,7 +159912,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "资助征集【公告】2027年甘湾创意文化村驻村艺术家征集公告",
       "ops": {
@@ -160150,7 +159940,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "资助征集【公告】2027年创作空间斗邱入驻艺术家征集公告",
       "ops": {
@@ -160178,7 +159968,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "资助征集[公告] 2027年度剧场链接资助项目表演艺术团体征集公告",
       "ops": {
@@ -160206,7 +159996,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "资助征集[公告] 2027年度釜山文化艺术资助项目第一次征集「艺术创作资助（原优秀艺术）」、「创作开发（基础、合作）」项目公告",
       "ops": {
@@ -160234,7 +160024,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "招标公告釜山文化财团指定金库招标公告",
       "ops": {
@@ -160262,7 +160052,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "招聘公告2026年度釜山文化基金会研究人员（C级）招聘公告",
       "ops": {
@@ -160290,7 +160080,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "征集[招募] 金库指定审议委员会外部委员候选人招募公告",
       "ops": {
@@ -160318,7 +160108,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "资助征集2027年残疾艺术家创作空间“OnGrew”入驻艺术家征集公告",
       "ops": {
@@ -160346,7 +160136,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "资助征集 2026年<青年艺术作品订阅>（策划型） 桃轩展览参展艺术家征集",
       "ops": {
@@ -160374,7 +160164,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "活动资讯[论坛] 文化政策网络论坛《Next Local · 2027年地方文化政策的新视野》举办",
       "ops": {
@@ -160402,7 +160192,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "活动资讯[活动] 2026年思相印文化站场地租赁《需求舞台》“一弦一声，一曲一节”",
       "ops": {
@@ -160430,7 +160220,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "活动资讯[活动] <第四届BPAM学院：连接> 主活动及进阶工作坊报名指南（2026年12月3日至4日）",
       "ops": {
@@ -160458,7 +160248,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "活动资讯[活动] 2026 红堤艺术中心开放式展厅《巧合的交汇点（SERENDIPITY: Unexpected Connections）》指南",
       "ops": {
@@ -160486,7 +160276,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "活动资讯[展览] 2026年创作空间斗邱策划展览《我的右手：靠谁的力量生活》",
       "ops": {
@@ -160507,14 +160297,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/main.do#",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "征集公告",
       "ops": {
@@ -160535,14 +160325,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/main.do#",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "招标公告",
       "ops": {
@@ -160563,14 +160353,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/main.do#",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "招聘公告",
       "ops": {
@@ -160591,14 +160381,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/main.do#",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "公告",
       "ops": {
@@ -160619,14 +160409,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/view.do?no=1013",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "场地租赁申请",
       "ops": {
@@ -160647,14 +160437,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/view.do?no=1012",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "申请课程",
       "ops": {
@@ -160675,14 +160465,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/view.do?no=1029",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "资料广场",
       "ops": {
@@ -160703,14 +160493,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/view.do?no=1033",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "模板库",
       "ops": {
@@ -160731,14 +160521,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/view.do?no=1031",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "招募赞助会员",
       "ops": {
@@ -160871,14 +160661,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/view.do?no=1020",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "订阅网络杂志《共感和》订阅网络杂志《共感和》",
       "ops": {
@@ -160899,14 +160689,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.busan.go.kr/",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山市厅",
       "ops": {
@@ -160927,14 +160717,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscc.or.kr/",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山文化会馆",
       "ops": {
@@ -160955,14 +160745,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.dureraum.org/",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "电影殿堂",
       "ops": {
@@ -160983,14 +160773,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://art.busan.go.kr/",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山市立美术馆",
       "ops": {
@@ -161011,14 +160801,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.arko.or.kr/",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "韩国文化艺术委员会",
       "ops": {
@@ -161039,14 +160829,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.arte.or.kr/",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "韩国文化艺术教育振兴院",
       "ops": {
@@ -161067,14 +160857,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://job.cleaneye.go.kr/",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "CleanEye",
       "ops": {
@@ -161095,14 +160885,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bncf.or.kr/",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山南区文化财团",
       "ops": {
@@ -161123,14 +160913,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bsjincf.or.kr/",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山镇文化基金会",
       "ops": {
@@ -161151,14 +160941,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "http://www.gjfac.org/gjfac",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "衿井文化基金会",
       "ops": {
@@ -161179,14 +160969,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://nafac.or.kr/",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "韩国广域文化财团联合会",
       "ops": {
@@ -161207,14 +160997,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/view.do?no=1054",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "隐私权政策",
       "ops": {
@@ -161235,14 +161025,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/view.do?no=1055",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "固定式影像信息处理设备运营与管理政策",
       "ops": {
@@ -161263,14 +161053,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/view.do?no=1056",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "拒绝未经授权的电子邮件收集",
       "ops": {
@@ -161291,14 +161081,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.acrc.go.kr/",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "举报违反公共利益的行为",
       "ops": {
@@ -161319,14 +161109,14 @@
       "city": "釜山",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "venue": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72",
-      "address": "부산문화재단 입찰집행관 PC * 문 의 처 - 과업 관련: 경영지원팀 051-745-7213 - 입찰·계약 관련: 재정관리팀 051-745-72, 釜山, South Korea",
+      "venue": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form",
+      "address": "부산항국제전시컨벤션센터 컨퍼런스 c홀 - 참석: 사전 온라인 신청 또는 현장 접수 후 참석 가능 >> 온라인 신청 링크: https://form, 釜山, South Korea",
       "sourceName": "釜山文化财团",
       "sourceUrl": "https://www.bscf.or.kr/view.do?no=1048",
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "交通指南",
       "ops": {
@@ -161336,6 +161126,731 @@
           "中国直飞城市"
         ],
         "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "4c66fd58a8e2",
+      "title": "演出指南",
+      "titleOriginal": "공연안내",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "演出指南",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "d403e3609787",
+      "title": "预订/会员",
+      "titleOriginal": "예매/회원",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "预订/会员",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "886c8b930ac3",
+      "title": "场地租赁指南",
+      "titleOriginal": "대관안내",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "场地租赁指南",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "d317b2cf528b",
+      "title": "艺术团信息",
+      "titleOriginal": "예술단정보",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "艺术团信息",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "30be3cd17651",
+      "title": "通知中心",
+      "titleOriginal": "알림마당",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "通知中心",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "9ce9a7a0c323",
+      "title": "典当行简介",
+      "titleOriginal": "전당소개",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "典当行简介",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "514c804d9db3",
+      "title": "文化艺术课堂",
+      "titleOriginal": "문화예술교실",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/onedu/cmd.do",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "文化艺术课堂",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "158ca9386c5a",
+      "title": "注册",
+      "titleOriginal": "회원가입",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=pg_regist",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "注册",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "e838eaba1782",
+      "title": "全南光州统合特别市市立交响乐团第 413 场定期音乐会“Dot.”",
+      "titleOriginal": "전남광주통합특별시립교향악단 413회 정기연주회 'Dot.'",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0101&boper=view&bnum=10438",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "全南光州统合特别市市立交响乐团第 413 场定期音乐会“Dot.”",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "c58c71f2a33b",
+      "title": "展示令人联想到世外桃源的理想自然景观的韩国画展览",
+      "titleOriginal": "무릉도원을 연상시키는 이상적인 자연 풍경을 선보이는 한국화 전시",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0101&boper=view&bnum=10497",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "展示令人联想到世外桃源的理想自然景观的韩国画展览",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "8e7946ff4bc5",
+      "title": "完整日程",
+      "titleOriginal": "전체일정",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0101&tab=2",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "完整日程",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "611f8fbaa95a",
+      "title": "付费会员",
+      "titleOriginal": "유료회원",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0205",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "付费会员",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "b0243a95db8d",
+      "title": "演出日程",
+      "titleOriginal": "공연일정",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0101",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "演出日程",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "3a3323ae5714",
+      "title": "座位图",
+      "titleOriginal": "좌석배치도",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0106",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "座位图",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "8ee34bbb15b2",
+      "title": "交通指南",
+      "titleOriginal": "찾아오시는길",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0706",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "交通指南",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "fb472e24e5ce",
+      "title": "交响乐团",
+      "titleOriginal": "교향악단",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05011",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "交响乐团",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "fe71ee2b2808",
+      "title": "国乐管弦乐团",
+      "titleOriginal": "국악관현악단",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05041",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "国乐管弦乐团",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "5cc246f0edca",
+      "title": "少年少女合唱团",
+      "titleOriginal": "소년소녀합창단",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05061",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "少年少女合唱团",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "0e8a21e6f15c",
+      "title": "歌剧团",
+      "titleOriginal": "오페라단",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05081",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "歌剧团",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "d4b48a12a3fa",
+      "title": "隐私权政策",
+      "titleOriginal": "개인정보처리방침",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=pg_com02",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "隐私权政策",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "b7ebefba6180",
+      "title": "视频信息处理运营政策",
+      "titleOriginal": "영상정보처리운영방침",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=pg_com06",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "视频信息处理运营政策",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "d70513402a2c",
+      "title": "行政服务章程",
+      "titleOriginal": "행정서비스헌장",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0703",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "行政服务章程",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "c668e9b8d0bd",
+      "title": "使用条款",
+      "titleOriginal": "이용약관",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=pg_com05",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "使用条款",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "1ede78db2fa2",
+      "title": "版权保护政策",
+      "titleOriginal": "저작권보호정책",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=pg_com03",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "版权保护政策",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "ab301c52656d",
+      "title": "拒绝收集电子邮件地址",
+      "titleOriginal": "이메일주소수집거부",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=pg_com04",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "拒绝收集电子邮件地址",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续29天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
       }
     },
@@ -161382,7 +161897,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "金丹菲：月下逍遥",
       "ops": {
@@ -161410,7 +161925,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "(点击预览)",
       "ops": {
@@ -161817,7 +162332,7 @@
       "sourceType": "tour",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "2026年光复路冬季灯光圣诞树节 2026年12月4日~2027年1月31日",
       "ops": {
@@ -161826,35 +162341,6 @@
         "reasons": [
           "中国直飞城市",
           "持续59天"
-        ],
-        "accessNote": "中国直飞配置：是（建议定期核验航季）",
-        "categoryVersion": 5
-      }
-    },
-    {
-      "id": "96ad7d0210f4",
-      "title": "清州特色活动",
-      "titleOriginal": "2026 광역문화재단 대표공연 콘텐츠‘충북은 공연중’ 공연 운영용역 입찰공고문",
-      "category": "local",
-      "city": "清州",
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-04",
-      "venue": "",
-      "address": "清州, South Korea",
-      "sourceName": "忠北文化财团（清州）",
-      "sourceUrl": "https://www.cbfc.or.kr/home/sub.php?menukey=6441&mod=view&no=2532429",
-      "sourceType": "culture",
-      "tags": [],
-      "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
-      "isNew": true,
-      "titleZh": "清州特色活动",
-      "ops": {
-        "score": 3,
-        "hot": false,
-        "reasons": [
-          "中国直飞城市",
-          "近期新增"
         ],
         "accessNote": "中国直飞配置：是（建议定期核验航季）",
         "categoryVersion": 5
@@ -162853,6 +163339,34 @@
       "lastSeen": "2026-12-07",
       "isNew": false,
       "titleZh": "为幸福的庆尚南道筹集小额捐款的申请",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "中国直飞城市"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "96ad7d0210f4",
+      "title": "清州特色活动",
+      "titleOriginal": "2026 광역문화재단 대표공연 콘텐츠‘충북은 공연중’ 공연 운영용역 입찰공고문",
+      "category": "local",
+      "city": "清州",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
+      "venue": "",
+      "address": "清州, South Korea",
+      "sourceName": "忠北文化财团（清州）",
+      "sourceUrl": "https://www.cbfc.or.kr/home/sub.php?menukey=6441&mod=view&no=2532429",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
+      "isNew": false,
+      "titleZh": "清州特色活动",
       "ops": {
         "score": 2,
         "hot": false,
@@ -164220,7 +164734,7 @@
       "sourceType": "tour",
       "tags": [],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "「广安里 M 无人机 x 激光秀」12月演出节目指南 2026年12月5日 ~ 2026年12月31日",
       "ops": {
@@ -165929,7 +166443,7 @@
       "sourceType": "tour",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "2026年釜山大桥马拉松 2026年12月6日~2026年12月6日",
       "ops": {
@@ -168786,7 +169300,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "展览[Neo Art Center 策划展]某位收藏家的藏品展2026年12月9日至2027年1月9日水岩路37号，Neo Art Center 4号展厅",
       "ops": {
@@ -168815,7 +169329,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "展览NEO艺术博览会 + NEO艺术中心藏品展2026年12月9日 ~ 2027年1月9日水岩路37号。NEO艺术中心1 · 3号、5号展厅",
       "ops": {
@@ -175911,7 +176425,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "演出2026年忠清北道立朗读剧场《你好，霍夫曼》2026年12月12日~2026年12月12日清州剧场J",
       "ops": {
@@ -179339,7 +179853,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "展览[清州Gallery One] A馆 B馆 韩国陶瓷协会定期协会展2026年12月15日~2026年12月20日忠清北道清州市相当区相当路81号街63号，1楼 Gallery One",
       "ops": {
@@ -179368,7 +179882,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
@@ -179396,7 +179910,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
@@ -179424,7 +179938,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
@@ -179452,7 +179966,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
@@ -179480,7 +179994,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
@@ -179508,7 +180022,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
@@ -179536,7 +180050,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
@@ -179564,7 +180078,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
@@ -179592,7 +180106,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
@@ -179620,7 +180134,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
@@ -179648,7 +180162,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
@@ -179676,7 +180190,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
@@ -179704,7 +180218,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "清州特色活动",
       "ops": {
@@ -179732,7 +180246,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "清州特色活动",
       "ops": {
@@ -179760,7 +180274,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "清州特色活动",
       "ops": {
@@ -179788,7 +180302,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "清州特色活动",
       "ops": {
@@ -179816,7 +180330,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "清州特色活动",
       "ops": {
@@ -179844,7 +180358,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "清州特色活动",
       "ops": {
@@ -179872,7 +180386,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "清州特色活动",
       "ops": {
@@ -179900,7 +180414,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "清州特色活动",
       "ops": {
@@ -179928,7 +180442,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "清州特色活动",
       "ops": {
@@ -179956,7 +180470,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "清州特色活动",
       "ops": {
@@ -179984,7 +180498,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "清州特色活动",
       "ops": {
@@ -180012,7 +180526,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "清州特色活动",
       "ops": {
@@ -180040,7 +180554,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "清州特色活动",
       "ops": {
@@ -180068,7 +180582,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "清州特色活动",
       "ops": {
@@ -180096,7 +180610,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "清州特色活动",
       "ops": {
@@ -180124,7 +180638,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "清州特色活动",
       "ops": {
@@ -180152,7 +180666,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "清州特色活动",
       "ops": {
@@ -180180,7 +180694,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "清州特色活动",
       "ops": {
@@ -180208,7 +180722,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "清州特色活动",
       "ops": {
@@ -180236,7 +180750,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "清州特色活动",
       "ops": {
@@ -180265,15 +180779,14 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
-        "score": 4,
-        "hot": true,
+        "score": 3,
+        "hot": false,
         "reasons": [
           "中国直飞城市",
-          "主流票务平台",
-          "近期新增"
+          "主流票务平台"
         ],
         "accessNote": "中国直飞配置：是（建议定期核验航季）",
         "categoryVersion": 5
@@ -180295,15 +180808,14 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
-        "score": 4,
-        "hot": true,
+        "score": 3,
+        "hot": false,
         "reasons": [
           "中国直飞城市",
-          "主流票务平台",
-          "近期新增"
+          "主流票务平台"
         ],
         "accessNote": "中国直飞配置：是（建议定期核验航季）",
         "categoryVersion": 5
@@ -180325,15 +180837,14 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
-        "score": 4,
-        "hot": true,
+        "score": 3,
+        "hot": false,
         "reasons": [
           "中国直飞城市",
-          "主流票务平台",
-          "近期新增"
+          "主流票务平台"
         ],
         "accessNote": "中国直飞配置：是（建议定期核验航季）",
         "categoryVersion": 5
@@ -180355,15 +180866,14 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
-        "score": 4,
-        "hot": true,
+        "score": 3,
+        "hot": false,
         "reasons": [
           "中国直飞城市",
-          "主流票务平台",
-          "近期新增"
+          "主流票务平台"
         ],
         "accessNote": "中国直飞配置：是（建议定期核验航季）",
         "categoryVersion": 5
@@ -180385,15 +180895,14 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
-        "score": 4,
-        "hot": true,
+        "score": 3,
+        "hot": false,
         "reasons": [
           "中国直飞城市",
-          "主流票务平台",
-          "近期新增"
+          "主流票务平台"
         ],
         "accessNote": "中国直飞配置：是（建议定期核验航季）",
         "categoryVersion": 5
@@ -180415,15 +180924,14 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
-        "score": 4,
-        "hot": true,
+        "score": 3,
+        "hot": false,
         "reasons": [
           "中国直飞城市",
-          "主流票务平台",
-          "近期新增"
+          "主流票务平台"
         ],
         "accessNote": "中国直飞配置：是（建议定期核验航季）",
         "categoryVersion": 5
@@ -180445,15 +180953,14 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
-        "score": 4,
-        "hot": true,
+        "score": 3,
+        "hot": false,
         "reasons": [
           "中国直飞城市",
-          "主流票务平台",
-          "近期新增"
+          "主流票务平台"
         ],
         "accessNote": "中国直飞配置：是（建议定期核验航季）",
         "categoryVersion": 5
@@ -180475,15 +180982,14 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
-        "score": 4,
-        "hot": true,
+        "score": 3,
+        "hot": false,
         "reasons": [
           "中国直飞城市",
-          "主流票务平台",
-          "近期新增"
+          "主流票务平台"
         ],
         "accessNote": "中国直飞配置：是（建议定期核验航季）",
         "categoryVersion": 5
@@ -180505,15 +181011,14 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
-        "score": 4,
-        "hot": true,
+        "score": 3,
+        "hot": false,
         "reasons": [
           "中国直飞城市",
-          "主流票务平台",
-          "近期新增"
+          "主流票务平台"
         ],
         "accessNote": "中国直飞配置：是（建议定期核验航季）",
         "categoryVersion": 5
@@ -180535,15 +181040,14 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
-        "score": 4,
-        "hot": true,
+        "score": 3,
+        "hot": false,
         "reasons": [
           "中国直飞城市",
-          "主流票务平台",
-          "近期新增"
+          "主流票务平台"
         ],
         "accessNote": "中国直飞配置：是（建议定期核验航季）",
         "categoryVersion": 5
@@ -181622,14 +182126,12 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "光州特色活动",
       "ops": {
-        "score": 1,
+        "score": 0,
         "hot": false,
-        "reasons": [
-          "近期新增"
-        ],
+        "reasons": [],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
       }
@@ -181650,14 +182152,12 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "光州特色活动",
       "ops": {
-        "score": 1,
+        "score": 0,
         "hot": false,
-        "reasons": [
-          "近期新增"
-        ],
+        "reasons": [],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
       }
@@ -181678,14 +182178,12 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "光州特色活动",
       "ops": {
-        "score": 1,
+        "score": 0,
         "hot": false,
-        "reasons": [
-          "近期新增"
-        ],
+        "reasons": [],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
       }
@@ -181706,14 +182204,12 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "光州特色活动",
       "ops": {
-        "score": 1,
+        "score": 0,
         "hot": false,
-        "reasons": [
-          "近期新增"
-        ],
+        "reasons": [],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
       }
@@ -181734,14 +182230,12 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "光州特色活动",
       "ops": {
-        "score": 1,
+        "score": 0,
         "hot": false,
-        "reasons": [
-          "近期新增"
-        ],
+        "reasons": [],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
       }
@@ -181762,14 +182256,12 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "光州特色活动",
       "ops": {
-        "score": 1,
+        "score": 0,
         "hot": false,
-        "reasons": [
-          "近期新增"
-        ],
+        "reasons": [],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
       }
@@ -181790,14 +182282,12 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "光州特色活动",
       "ops": {
-        "score": 1,
+        "score": 0,
         "hot": false,
-        "reasons": [
-          "近期新增"
-        ],
+        "reasons": [],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
       }
@@ -181818,14 +182308,12 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "光州特色活动",
       "ops": {
-        "score": 1,
+        "score": 0,
         "hot": false,
-        "reasons": [
-          "近期新增"
-        ],
+        "reasons": [],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
       }
@@ -181846,14 +182334,12 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "光州特色活动",
       "ops": {
-        "score": 1,
+        "score": 0,
         "hot": false,
-        "reasons": [
-          "近期新增"
-        ],
+        "reasons": [],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
       }
@@ -181874,14 +182360,12 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "光州特色活动",
       "ops": {
-        "score": 1,
+        "score": 0,
         "hot": false,
-        "reasons": [
-          "近期新增"
-        ],
+        "reasons": [],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
       }
@@ -181902,14 +182386,12 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "光州特色活动",
       "ops": {
-        "score": 1,
+        "score": 0,
         "hot": false,
-        "reasons": [
-          "近期新增"
-        ],
+        "reasons": [],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
       }
@@ -181930,14 +182412,12 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "光州特色活动",
       "ops": {
-        "score": 1,
+        "score": 0,
         "hot": false,
-        "reasons": [
-          "近期新增"
-        ],
+        "reasons": [],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
       }
@@ -181958,14 +182438,12 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "光州特色活动",
       "ops": {
-        "score": 1,
+        "score": 0,
         "hot": false,
-        "reasons": [
-          "近期新增"
-        ],
+        "reasons": [],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
       }
@@ -181986,14 +182464,12 @@
       "tags": [],
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "titleZh": "光州特色活动",
       "ops": {
-        "score": 1,
+        "score": 0,
         "hot": false,
-        "reasons": [
-          "近期新增"
-        ],
+        "reasons": [],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
       }
@@ -182651,6 +183127,306 @@
       }
     },
     {
+      "id": "012861385a4d",
+      "title": "家庭站点",
+      "titleOriginal": "Family Site",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "YES24 Ticket 地区演出",
+      "sourceUrl": "https://ticket.yes24.com/New/Recommend/Area.aspx#",
+      "sourceType": "ticket",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "家庭站点",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "主流票务平台",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "33c7b860d6ec",
+      "title": "STYLE24",
+      "titleOriginal": "STYLE24",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "YES24 Ticket 地区演出",
+      "sourceUrl": "https://www.style24.com/",
+      "sourceType": "ticket",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "STYLE24",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "主流票务平台",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "f777f4b82e95",
+      "title": "韩世YES24控股公司",
+      "titleOriginal": "한세예스24홀딩스",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "YES24 Ticket 地区演出",
+      "sourceUrl": "https://hansaeyes24.com/",
+      "sourceType": "ticket",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "韩世YES24控股公司",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "主流票务平台",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "25b1ce0ba256",
+      "title": "韩世实业",
+      "titleOriginal": "한세실업",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "YES24 Ticket 地区演出",
+      "sourceUrl": "https://www.hansae.com/",
+      "sourceType": "ticket",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "韩世实业",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "主流票务平台",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "dcd85a68fb21",
+      "title": "韩世梦想",
+      "titleOriginal": "한세드림",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "YES24 Ticket 地区演出",
+      "sourceUrl": "https://www.hansaedreams.co.kr/",
+      "sourceType": "ticket",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "韩世梦想",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "主流票务平台",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "6b9e0e2d0406",
+      "title": "韩世MK",
+      "titleOriginal": "한세MK",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "YES24 Ticket 地区演出",
+      "sourceUrl": "https://hansaemk.com/",
+      "sourceType": "ticket",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "韩世MK",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "主流票务平台",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "a21c26246a86",
+      "title": "东亚出版社",
+      "titleOriginal": "동아출판",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "YES24 Ticket 地区演出",
+      "sourceUrl": "https://www.dongapublishing.com/main.donga",
+      "sourceType": "ticket",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "东亚出版社",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "主流票务平台",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "18f7f45688dd",
+      "title": "1:1 询问",
+      "titleOriginal": "1:1 문의",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "YES24 Ticket 地区演出",
+      "sourceUrl": "https://www.yes24.com/Mall/Help/Main",
+      "sourceType": "ticket",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "1:1 询问",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "主流票务平台",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "a78f6426f16a",
+      "title": "确认商家信息",
+      "titleOriginal": "사업자 정보확인",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "YES24 Ticket 地区演出",
+      "sourceUrl": "https://www.ftc.go.kr/bizCommPop.do?wrkr_no=2298137000",
+      "sourceType": "ticket",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "确认商家信息",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "主流票务平台",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "2c0114b804fd",
+      "title": "服务签约事实确认",
+      "titleOriginal": "서비스가입사실확인",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "YES24 Ticket 地区演出",
+      "sourceUrl": "https://mall.sgic.co.kr/csh/iutf/sh/shop/CSHINFO004VM0.mvc?tm=3&q_sk=2&q_sv=2298137000",
+      "sourceType": "ticket",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "服务签约事实确认",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "主流票务平台",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
       "id": "cd3ac2939c1f",
       "title": "去釜山的话，",
       "titleOriginal": "부산에가면",
@@ -183042,7 +183818,7 @@
       "sourceType": "tour",
       "tags": [],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "第四届温泉川灯光节 2026年12月18日~2027年2月10日",
       "ops": {
@@ -183168,6 +183944,35 @@
           "中国直飞城市"
         ],
         "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "060eec9f2c44",
+      "title": "2026年梁林&圣诞文化节2026年12月18日~2026年12月31日",
+      "titleOriginal": "2026 양림&크리스마스 문화축제2026.12.18 ~ 2026.12.31",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-31",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州旅游",
+      "sourceUrl": "https://dmgj.kr/event.es?mid=a10303000000&p_cate=0303&category=0303000000&act=view&seq=10561",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "2026年梁林&圣诞文化节2026年12月18日~2026年12月31日",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续14天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
       }
     },
@@ -183648,6 +184453,482 @@
       }
     },
     {
+      "id": "a7f2ea3627e1",
+      "title": "注册",
+      "titleOriginal": "회원가입",
+      "category": "local",
+      "city": "蔚山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "蔚山, South Korea",
+      "sourceName": "蔚山市活动入口",
+      "sourceUrl": "https://ulsan.go.kr/y/member/page.do;jsessionid=fL2M8L_BWxgg1H83z4nyOU1WlX0SB2LoOSOjIPp-gZdlk8EKHdUc!1284696206!238263639?mnu_code=M005000",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "注册",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按釜山接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "2a125ba83d17",
+      "title": "我的页面",
+      "titleOriginal": "마이페이지",
+      "category": "local",
+      "city": "蔚山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "蔚山, South Korea",
+      "sourceName": "蔚山市活动入口",
+      "sourceUrl": "https://ulsan.go.kr/y/member/main.do;jsessionid=fL2M8L_BWxgg1H83z4nyOU1WlX0SB2LoOSOjIPp-gZdlk8EKHdUc!1284696206!238263639",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "我的页面",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按釜山接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "12c3ca3e02d6",
+      "title": "培训课程",
+      "titleOriginal": "교육강좌",
+      "category": "local",
+      "city": "蔚山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "蔚山, South Korea",
+      "sourceName": "蔚山市活动入口",
+      "sourceUrl": "https://ulsan.go.kr/y/yes/page.do;jsessionid=fL2M8L_BWxgg1H83z4nyOU1WlX0SB2LoOSOjIPp-gZdlk8EKHdUc!1284696206!238263639?mnu_code=F300",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "培训课程",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按釜山接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "f0fc68c2e9be",
+      "title": "文化体验",
+      "titleOriginal": "문화체험",
+      "category": "local",
+      "city": "蔚山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "蔚山, South Korea",
+      "sourceName": "蔚山市活动入口",
+      "sourceUrl": "https://ulsan.go.kr/y/yes/page.do;jsessionid=fL2M8L_BWxgg1H83z4nyOU1WlX0SB2LoOSOjIPp-gZdlk8EKHdUc!1284696206!238263639?mnu_code=F400",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "文化体验",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按釜山接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "51808616ffee",
+      "title": "体育设施",
+      "titleOriginal": "체육시설",
+      "category": "local",
+      "city": "蔚山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "蔚山, South Korea",
+      "sourceName": "蔚山市活动入口",
+      "sourceUrl": "https://ulsan.go.kr/y/yes/page.do;jsessionid=fL2M8L_BWxgg1H83z4nyOU1WlX0SB2LoOSOjIPp-gZdlk8EKHdUc!1284696206!238263639?mnu_code=F100",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "体育设施",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按釜山接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "3f270d8b1328",
+      "title": "设施租赁",
+      "titleOriginal": "시설대관",
+      "category": "local",
+      "city": "蔚山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "蔚山, South Korea",
+      "sourceName": "蔚山市活动入口",
+      "sourceUrl": "https://ulsan.go.kr/y/yes/page.do;jsessionid=fL2M8L_BWxgg1H83z4nyOU1WlX0SB2LoOSOjIPp-gZdlk8EKHdUc!1284696206!238263639?mnu_code=F200",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "设施租赁",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按釜山接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "0196f1732016",
+      "title": "我的预订状态",
+      "titleOriginal": "나의 예약현황",
+      "category": "local",
+      "city": "蔚山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "蔚山, South Korea",
+      "sourceName": "蔚山市活动入口",
+      "sourceUrl": "https://ulsan.go.kr/y/yes/page.do;jsessionid=fL2M8L_BWxgg1H83z4nyOU1WlX0SB2LoOSOjIPp-gZdlk8EKHdUc!1284696206!238263639?mnu_code=myrsv",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "我的预订状态",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按釜山接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "9256d73e49b3",
+      "title": "使用指南",
+      "titleOriginal": "이용안내",
+      "category": "local",
+      "city": "蔚山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "蔚山, South Korea",
+      "sourceName": "蔚山市活动入口",
+      "sourceUrl": "https://ulsan.go.kr/y/yes/page.do;jsessionid=fL2M8L_BWxgg1H83z4nyOU1WlX0SB2LoOSOjIPp-gZdlk8EKHdUc!1284696206!238263639?mnu_code=Y003000",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "使用指南",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按釜山接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "19acb683960a",
+      "title": "预订指南",
+      "titleOriginal": "예약안내",
+      "category": "local",
+      "city": "蔚山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "蔚山, South Korea",
+      "sourceName": "蔚山市活动入口",
+      "sourceUrl": "https://ulsan.go.kr/y/yes/page.do;jsessionid=fL2M8L_BWxgg1H83z4nyOU1WlX0SB2LoOSOjIPp-gZdlk8EKHdUc!1284696206!238263639?mnu_code=Y003004",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "预订指南",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按釜山接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "cf9fd56f345e",
+      "title": "付款指南",
+      "titleOriginal": "결제안내",
+      "category": "local",
+      "city": "蔚山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "蔚山, South Korea",
+      "sourceName": "蔚山市活动入口",
+      "sourceUrl": "https://ulsan.go.kr/y/yes/page.do;jsessionid=fL2M8L_BWxgg1H83z4nyOU1WlX0SB2LoOSOjIPp-gZdlk8EKHdUc!1284696206!238263639?mnu_code=Y003005",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "付款指南",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按釜山接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "e0c9cd8e1d0d",
+      "title": "解决支付错误",
+      "titleOriginal": "결제오류해결",
+      "category": "local",
+      "city": "蔚山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "蔚山, South Korea",
+      "sourceName": "蔚山市活动入口",
+      "sourceUrl": "https://ulsan.go.kr/y/yes/page.do;jsessionid=fL2M8L_BWxgg1H83z4nyOU1WlX0SB2LoOSOjIPp-gZdlk8EKHdUc!1284696206!238263639?mnu_code=Y003002&bod_sn=221&pageNo=1&cmd=2",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "解决支付错误",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按釜山接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "298fa9227a84",
+      "title": "电话号码指南",
+      "titleOriginal": "전화번호안내",
+      "category": "local",
+      "city": "蔚山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "蔚山, South Korea",
+      "sourceName": "蔚山市活动入口",
+      "sourceUrl": "https://ulsan.go.kr/y/yes/page.do;jsessionid=fL2M8L_BWxgg1H83z4nyOU1WlX0SB2LoOSOjIPp-gZdlk8EKHdUc!1284696206!238263639?mnu_code=Y003007",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "电话号码指南",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按釜山接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "112393729620",
+      "title": "快速预订（蔚山Mowa会员机构）",
+      "titleOriginal": "빠른예약(울산모아 회원기관)",
+      "category": "local",
+      "city": "蔚山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "蔚山, South Korea",
+      "sourceName": "蔚山市活动入口",
+      "sourceUrl": "https://ulsan.go.kr/y/yes/page.do;jsessionid=fL2M8L_BWxgg1H83z4nyOU1WlX0SB2LoOSOjIPp-gZdlk8EKHdUc!1284696206!238263639?mnu_code=Y003003",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "快速预订（蔚山Mowa会员机构）",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按釜山接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "96c93c9b750e",
+      "title": "前往蔚山终身教育",
+      "titleOriginal": "울산평생교육바로가기",
+      "category": "local",
+      "city": "蔚山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "蔚山, South Korea",
+      "sourceName": "蔚山市活动入口",
+      "sourceUrl": "https://uill.uri.re.kr/damoa/lecture/lectureList.do",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "前往蔚山终身教育",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按釜山接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "d64f30550a95",
+      "title": "前往数字学习平台",
+      "titleOriginal": "디지털배움터바로가기",
+      "category": "local",
+      "city": "蔚山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "蔚山, South Korea",
+      "sourceName": "蔚山市活动入口",
+      "sourceUrl": "https://xn--2z1bw8k1pjz5ccumkb.kr/",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "前往数字学习平台",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按釜山接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "df0c11ae1e0d",
+      "title": "前往蔚山设施公团",
+      "titleOriginal": "울산시설공단바로가기",
+      "category": "local",
+      "city": "蔚山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "蔚山, South Korea",
+      "sourceName": "蔚山市活动入口",
+      "sourceUrl": "https://www.uic.or.kr/main/mainPage.do",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "前往蔚山设施公团",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按釜山接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "747247b2a2e0",
+      "title": "前往蔚山教育厅",
+      "titleOriginal": "울산교육청바로가기",
+      "category": "local",
+      "city": "蔚山",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "venue": "",
+      "address": "蔚山, South Korea",
+      "sourceName": "蔚山市活动入口",
+      "sourceUrl": "https://use.go.kr/booking",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "前往蔚山教育厅",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按釜山接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
       "id": "4d7e3e93f2c3",
       "title": "大邱Baekjiyoung音乐会Baekilmong2026.12.19清玛艺术中心大厅",
       "titleOriginal": "대구백지영 콘서트백일몽2026.12.19천마아트센터 그랜드홀",
@@ -183722,7 +185003,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "大邱特色活动",
       "ops": {
@@ -184273,7 +185554,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "2026 乐队直播演唱会",
       "ops": {
@@ -184283,6 +185564,1020 @@
           "追星事件"
         ],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "eefd08ce92c4",
+      "title": "市立少年少女合唱团 2027 年上半年新招募青少年团员……",
+      "titleOriginal": "시립소년소녀합창단 2027년도 상반기 신규 청소년단...",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-22",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0601&boper=view&bnum=10532",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "市立少年少女合唱团 2027 年上半年新招募青少年团员……",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续4天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "96de00560285",
+      "title": "11.04 2027年上半年全南光州特别市艺术殿堂演出厅常年随时租用公告",
+      "titleOriginal": "11.04 2027년 상반기 전남광주통합특별시예술의전당 공연장 상시 수시대관 공고",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-22",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0601&boper=view&bnum=10427",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "11.04 2027年上半年全南光州特别市艺术殿堂演出厅常年随时租用公告",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续4天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "8233318f7be5",
+      "title": "11.02 2027 年上半年全南光州统合特别市艺术殿堂演出厅不定期租用使用预约……",
+      "titleOriginal": "11.02 2027년 상반기 전남광주통합특별시예술의전당 공연장 수시대관 사용예약...",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-22",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0601&boper=view&bnum=10424",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "11.02 2027 年上半年全南光州统合特别市艺术殿堂演出厅不定期租用使用预约……",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续4天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "9490fbecf189",
+      "title": "10.14 2027 年上半年全南光州统合特别市艺术殿堂演出厅不定期租用使用预约……",
+      "titleOriginal": "10.14 2027년 상반기 전남광주통합특별시예술의전당 공연장 수시대관 사용예약...",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-22",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0601&boper=view&bnum=10287",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "10.14 2027 年上半年全南光州统合特别市艺术殿堂演出厅不定期租用使用预约……",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续4天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "9f41c2f2404b",
+      "title": "10.01 2027 年上半年全南光州统合特别市艺术殿堂演出厅定期租赁使用预约……",
+      "titleOriginal": "10.01 2027년 상반기 전남광주통합특별시예술의전당 공연장 정기대관 사용예약...",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-22",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0601&boper=view&bnum=10266",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "10.01 2027 年上半年全南光州统合特别市艺术殿堂演出厅定期租赁使用预约……",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续4天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "c3bee2608e9a",
+      "title": "10.01 2026年市立芭蕾舞团《胡桃夹子》演出儿童客串演员追加招募公告",
+      "titleOriginal": "10.01 2026년 시립발레단 '호두까기 인형' 공연 어린이 객원 추가모집 공고",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-22",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0601&boper=view&bnum=10264",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "10.01 2026年市立芭蕾舞团《胡桃夹子》演出儿童客串演员追加招募公告",
+      "ops": {
+        "score": 2,
+        "hot": false,
+        "reasons": [
+          "持续4天",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "b8cb06037cc4",
+      "title": "搜索",
+      "titleOriginal": "검색하기",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "javascript:;",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "搜索",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "0fe41c27f83b",
+      "title": "主页",
+      "titleOriginal": "Home",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/index.do",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "主页",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "5ff1c14399d5",
+      "title": "分享到 Facebook",
+      "titleOriginal": "페이스북으로 공유",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventDayScheduleList.do#none",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "分享到 Facebook",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "a3e4da70b3f4",
+      "title": "分享到 Twitter",
+      "titleOriginal": "트위터로 공유",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventDayScheduleList.do#none",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "分享到 Twitter",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "eda3aab6e11a",
+      "title": "2026 大田...",
+      "titleOriginal": "2026 대전...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=13761&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "2026 大田...",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "fdc8c4247885",
+      "title": "张士翼的响板……",
+      "titleOriginal": "장사익소리판 ...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=14651&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "张士翼的响板……",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "1b4fd7b5635a",
+      "title": "2026 木原……",
+      "titleOriginal": "2026 목원...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=14652&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "2026 木原……",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "4abbc0e0a57b",
+      "title": "2026年……",
+      "titleOriginal": "2026년 대...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=13762&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "2026年……",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "3f1ebea4c28e",
+      "title": "第 43 届大德……",
+      "titleOriginal": "제43회 대덕...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=14653&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "第 43 届大德……",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "26fd394fe1fe",
+      "title": "2026 年制作……",
+      "titleOriginal": "2026 제작...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=14650&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "2026 年制作……",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "0211d523311e",
+      "title": "[生活艺术的……",
+      "titleOriginal": "[생활예술의 ...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=14654&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "[生活艺术的……",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "c333d35f21cc",
+      "title": "洪承正小提琴……",
+      "titleOriginal": "홍승정 바이올...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=14655&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "洪承正小提琴……",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "555dc2b41e66",
+      "title": "木材文化体验馆……",
+      "titleOriginal": "목재문화체험장...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=13763&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "木材文化体验馆……",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "816c8220800e",
+      "title": "环球芭蕾舞团……",
+      "titleOriginal": "유니버설발레단...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=14656&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "环球芭蕾舞团……",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "509b50f87b8b",
+      "title": "2026 赛季……",
+      "titleOriginal": "2026 시즌...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=14647&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "2026 赛季……",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "8e7f14263153",
+      "title": "三重奏《玛挪亚》……",
+      "titleOriginal": "트리오 마노아...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=14659&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "三重奏《玛挪亚》……",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "ed33cf183b69",
+      "title": "岁末音乐会 [...",
+      "titleOriginal": "송년음악회 [...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=14660&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "岁末音乐会 [...",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "f8fe37882e91",
+      "title": "圣诞节……",
+      "titleOriginal": "크리스마스 영...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=14661&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "圣诞节……",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "e45bbf343b82",
+      "title": "针对小学生……",
+      "titleOriginal": "초등학생을 위...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=14663&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "针对小学生……",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "e442d32199d4",
+      "title": "大田民画Nuri……",
+      "titleOriginal": "대전민화누리 ...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=13764&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "大田民画Nuri……",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "68f54b7b7202",
+      "title": "戏剧《我爱你……",
+      "titleOriginal": "연극 [사랑해...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=14665&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "戏剧《我爱你……",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "5daee77667bb",
+      "title": "MelON……",
+      "titleOriginal": "MelON 디...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=14668&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "MelON……",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "84ef99638859",
+      "title": "金智友回国……",
+      "titleOriginal": "김지우 귀국 ...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=14667&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "金智友回国……",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "c4c06c164e4b",
+      "title": "2026 尤贝尔……",
+      "titleOriginal": "2026 유벨...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=14669&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "2026 尤贝尔……",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "e3db2ef55ad9",
+      "title": "浪漫主义大师……",
+      "titleOriginal": "낭만주의 거장...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=14670&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "浪漫主义大师……",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "a7d6e8ffdcab",
+      "title": "2026年助理……",
+      "titleOriginal": "2026 조수...",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/fvu/FvuEventView.do?eventSeq=14671&menuSeq=504",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "2026年助理……",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "d6a6c0cbd1c3",
+      "title": "隐私权政策",
+      "titleOriginal": "개인정보처리방침",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=2062",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "隐私权政策",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "52f0f276a86c",
+      "title": "视频信息处理设备运营与管理政策",
+      "titleOriginal": "영상정보처리기기 운영·관리방침",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=1757",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "视频信息处理设备运营与管理政策",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "7d1380f5bfe1",
+      "title": "网站改进意见",
+      "titleOriginal": "누리집 개선의견",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=1507",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "网站改进意见",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "8ad9f979d210",
+      "title": "交通指南",
+      "titleOriginal": "찾아오시는길",
+      "category": "local",
+      "city": "大田",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "大田, South Korea",
+      "sourceName": "大田市活动日历",
+      "sourceUrl": "https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=1643",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "交通指南",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按清州机场接驳，不直接加直飞分",
         "categoryVersion": 5
       }
     },
@@ -184651,34 +186946,6 @@
       }
     },
     {
-      "id": "c1234caa9873",
-      "title": "隐私权政策",
-      "titleOriginal": "개인정보처리방침",
-      "category": "local",
-      "city": "光州",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "",
-      "address": "光州, South Korea",
-      "sourceName": "Melon Ticket · 光州",
-      "sourceUrl": "javascript:MELON.WEBSVC.POC.link.goTerms('privateinfo', 'privateinfo');",
-      "sourceType": "ticket",
-      "tags": [],
-      "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-03",
-      "isNew": false,
-      "titleZh": "隐私权政策",
-      "ops": {
-        "score": 1,
-        "hot": false,
-        "reasons": [
-          "主流票务平台"
-        ],
-        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
-        "categoryVersion": 5
-      }
-    },
-    {
       "id": "d02dac7c4457",
       "title": "青少年保护政策",
       "titleOriginal": "청소년보호정책",
@@ -184785,6 +187052,370 @@
         "hot": false,
         "reasons": [
           "主流票务平台"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "c481211b337b",
+      "title": "欧麦光州。光州旅游",
+      "titleOriginal": "오매광주. 광주관광",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州旅游",
+      "sourceUrl": "https://tour.gwangju.go.kr/",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "欧麦光州。光州旅游",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "78db0c19a2d2",
+      "title": "游览全南光州",
+      "titleOriginal": "VISIT전남광주",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州旅游",
+      "sourceUrl": "https://tour.jeonnam-gwangju.go.kr/",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "游览全南光州",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "1020c41fcb7d",
+      "title": "全南光州特别统合市",
+      "titleOriginal": "전남광주통합특별시",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州旅游",
+      "sourceUrl": "https://www.jeonnam-gwangju.go.kr/",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "全南光州特别统合市",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "e4c76066ef72",
+      "title": "Facebook",
+      "titleOriginal": "Facebook",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州旅游",
+      "sourceUrl": "https://www.facebook.com/visitgwangju.official",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "Facebook",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "57b6affce540",
+      "title": "Instagram",
+      "titleOriginal": "Instagram",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州旅游",
+      "sourceUrl": "https://www.instagram.com/gwangju_city",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "Instagram",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "8e9d3cecb76e",
+      "title": "Naver 博客",
+      "titleOriginal": "Naver Blog",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州旅游",
+      "sourceUrl": "https://blog.naver.com/gwangju_city",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "Naver 博客",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "11e9bc182e5e",
+      "title": "Daumtvpot",
+      "titleOriginal": "Youtube",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州旅游",
+      "sourceUrl": "https://www.youtube.com/channel/UCpCtv8fw6egexjhOJpN1IZw",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "Daumtvpot",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "220c9039989e",
+      "title": "主页",
+      "titleOriginal": "HOME",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州旅游",
+      "sourceUrl": "javascript:;",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "主页",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "b21b4652e3e1",
+      "title": "今天，光州",
+      "titleOriginal": "오늘, 광주",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州旅游",
+      "sourceUrl": "javascript:;",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "今天，光州",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "310df64e9be0",
+      "title": "活动日程",
+      "titleOriginal": "행사일정",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州旅游",
+      "sourceUrl": "javascript:;",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "活动日程",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "0eb268028dd3",
+      "title": "节日/活动",
+      "titleOriginal": "축제/행사",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州旅游",
+      "sourceUrl": "javascript:;",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "节日/活动",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "13850ec7d827",
+      "title": "教育/体验",
+      "titleOriginal": "교육/체험",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州旅游",
+      "sourceUrl": "https://tour.gwangju.go.kr/home/tour/culture/edu.cs?m=318",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "教育/体验",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "4b81b3793941",
+      "title": "版权保护政策",
+      "titleOriginal": "저작권보호정책",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州旅游",
+      "sourceUrl": "https://www.gwangju.go.kr/contentsView.do?pageId=www818",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "版权保护政策",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
         ],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
@@ -185799,6 +188430,88 @@
       }
     },
     {
+      "id": "a35c98c9f222",
+      "title": "节日与活动",
+      "titleOriginal": "축제·행사",
+      "category": "local",
+      "city": "蔚山",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "蔚山, South Korea",
+      "sourceName": "蔚山市活动入口",
+      "sourceUrl": "https://ulsan.go.kr/y/yes/main.do#",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "节日与活动",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按釜山接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "ea0e95ef81e2",
+      "title": "正在进行中 青年舞台上，每个角落都充满文化的一天《展现我们的风采》第1天 Merry Donggu Day 节日期间丨2026年12月19日~2026年12月19日",
+      "titleOriginal": "진행중 청년스테이지온 구석구석 문화가 있는 날 &lt;우리의 면을 펼치며&gt; Day1 메리동구데이 축제기간ㅣ 26.12.19 ~ 26.12.19",
+      "category": "local",
+      "city": "蔚山",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "蔚山, South Korea",
+      "sourceName": "蔚山市活动入口",
+      "sourceUrl": "https://ulsanculture.kr/webuser/exhibit/%EA%B5%AC%EC%84%9D%EA%B5%AC%EC%84%9D-%EB%AC%B8%ED%99%94%EA%B0%80-%EC%9E%88%EB%8A%94-%EC%9A%B0%EB%A6%AC%EC%9D%98-%EB%A9%B4%EC%9D%84-3860",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "正在进行中 青年舞台上，每个角落都充满文化的一天《展现我们的风采》第1天 Merry Donggu Day 节日期间丨2026年12月19日~2026年12月19日",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按釜山接驳，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "c1234caa9873",
+      "title": "隐私权政策",
+      "titleOriginal": "개인정보처리방침",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州旅游",
+      "sourceUrl": "https://www.gwangju.go.kr/contentsView.do?pageId=www817",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-10-19",
+      "lastSeen": "2026-12-19",
+      "isNew": false,
+      "titleZh": "隐私权政策",
+      "ops": {
+        "score": 0,
+        "hot": false,
+        "reasons": [],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
       "id": "92a8be219642",
       "title": "全南光州市立少年少女合唱团第 148 场定期演出《以光相伴 50 年，以歌声开启未来》",
       "titleOriginal": "전남광주시립소년소녀합창단 제148회 정기공연 <빛으로 이어온 50년, 노래로 여는 미래>",
@@ -185813,7 +188526,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "全南光州市立少年少女合唱团第 148 场定期演出《以光相伴 50 年，以歌声开启未来》",
       "ops": {
@@ -185839,7 +188552,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "预订",
       "ops": {
@@ -185865,7 +188578,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-10-21",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "春南光州少年合唱团第148次例行演出……",
       "ops": {
@@ -185891,7 +188604,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-10-21",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "(点击预览)",
       "ops": {
@@ -185917,7 +188630,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "光州特色活动",
       "ops": {
@@ -185943,7 +188656,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "光州特色活动",
       "ops": {
@@ -185995,7 +188708,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-10-21",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "(点击预览)",
       "ops": {
@@ -186021,7 +188734,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-10-21",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "预订",
       "ops": {
@@ -186055,6 +188768,517 @@
         "hot": false,
         "reasons": [],
         "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "7f9fbd7a80fb",
+      "title": "2027年韩国购物季 2026年12月23日~2027年2月13日",
+      "titleOriginal": "2027 코리아그랜드세일 2026-12-23 ~ 2027-02-13",
+      "category": "shopping",
+      "city": "釜山",
+      "startDate": "2026-12-23",
+      "endDate": "2027-02-13",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "Visit Busan",
+      "sourceUrl": "https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&menuCd=DOM_000000204012000000&dataSid=6544",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "2027年韩国购物季 2026年12月23日~2027年2月13日",
+      "ops": {
+        "score": 6,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "购物需求强",
+          "持续53天",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "a5af4e5ae50b",
+      "title": "去釜山的话，",
+      "titleOriginal": "부산에가면",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-23",
+      "endDate": "2027-02-13",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "Visit Busan",
+      "sourceUrl": "javascript:",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "去釜山的话，",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "持续53天",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "8824d51bb997",
+      "title": "推荐行程",
+      "titleOriginal": "추천여행",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-23",
+      "endDate": "2027-02-13",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "Visit Busan",
+      "sourceUrl": "javascript:",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "推荐行程",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "持续53天",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "5fbcba00c0fe",
+      "title": "旅行准备",
+      "titleOriginal": "여행준비",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-23",
+      "endDate": "2027-02-13",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "Visit Busan",
+      "sourceUrl": "javascript:",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "旅行准备",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "持续53天",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "2490dc035638",
+      "title": "实用信息",
+      "titleOriginal": "유용한정보",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-23",
+      "endDate": "2027-02-13",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "Visit Busan",
+      "sourceUrl": "javascript:",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "实用信息",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "持续53天",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "b019c19f028f",
+      "title": "釜山特色活动",
+      "titleOriginal": "English",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-23",
+      "endDate": "2027-02-13",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "Visit Busan",
+      "sourceUrl": "https://www.visitbusan.net/en/index.do",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "釜山特色活动",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "持续53天",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "e0049b597520",
+      "title": "中文(简体)",
+      "titleOriginal": "中文(简体)",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-23",
+      "endDate": "2027-02-13",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "Visit Busan",
+      "sourceUrl": "https://www.visitbusan.net/zhs/index.do",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "中文(简体)",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "持续53天",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "b1e649fc31e2",
+      "title": "中文(繁體)",
+      "titleOriginal": "中文(繁體)",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-23",
+      "endDate": "2027-02-13",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "Visit Busan",
+      "sourceUrl": "https://www.visitbusan.net/zht/index.do",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "中文(繁體)",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "持续53天",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "ba5db4d58707",
+      "title": "请输入关键词",
+      "titleOriginal": "검색어를 입력해주세요",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-23",
+      "endDate": "2027-02-13",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "Visit Busan",
+      "sourceUrl": "javascript:",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "请输入关键词",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "持续53天",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "7127a8871ed9",
+      "title": "登录",
+      "titleOriginal": "로그인.",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-23",
+      "endDate": "2027-02-13",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "Visit Busan",
+      "sourceUrl": "javascript:void(0);",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "登录",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "持续53天",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "b6316e6393be",
+      "title": "我的页面",
+      "titleOriginal": "마이페이지",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-23",
+      "endDate": "2027-02-13",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "Visit Busan",
+      "sourceUrl": "javascript:void(0);",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "我的页面",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "持续53天",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "0b0b3a02d020",
+      "title": "节日与活动",
+      "titleOriginal": "축제·행사",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-23",
+      "endDate": "2027-02-13",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "Visit Busan",
+      "sourceUrl": "https://www.visitbusan.net/index.do;jsessionid=7F704B8DD7D4D3CDF10949D0357E743B?menuCd=DOM_000000204012000000",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "节日与活动",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "持续53天",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "41fedbf3e8f9",
+      "title": "演出·展览",
+      "titleOriginal": "공연·전시",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-23",
+      "endDate": "2027-02-13",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "Visit Busan",
+      "sourceUrl": "https://www.visitbusan.net/index.do?menuCd=DOM_000000204019000000",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "演出·展览",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "持续53天",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "cba920385967",
+      "title": "活动与节日",
+      "titleOriginal": "행사·축제",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-23",
+      "endDate": "2027-02-13",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "Visit Busan",
+      "sourceUrl": "https://www.visitbusan.net/index.do?menuCd=DOM_000000204012000000",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "活动与节日",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "持续53天",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "52c93b1b92d3",
+      "title": "隐私政策",
+      "titleOriginal": "개인정보보호방침",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-23",
+      "endDate": "2027-02-13",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "Visit Busan",
+      "sourceUrl": "https://www.busan.go.kr/vprivacy1",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "隐私政策",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "持续53天",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "6c3e683b776b",
+      "title": "版权保护政策条款",
+      "titleOriginal": "저작권보호정책 약관",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-23",
+      "endDate": "2027-02-13",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "Visit Busan",
+      "sourceUrl": "https://www.busan.go.kr/cright",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "版权保护政策条款",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "持续53天",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "d41db32b477e",
+      "title": "下载查看器",
+      "titleOriginal": "뷰어다운로드",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2026-12-23",
+      "endDate": "2027-02-13",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "Visit Busan",
+      "sourceUrl": "https://www.busan.go.kr/viewdn",
+      "sourceType": "tour",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "下载查看器",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "持续53天",
+          "近期新增"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
         "categoryVersion": 5
       }
     },
@@ -186763,7 +189987,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "展览[忠北画廊首尔馆] 郑奉基雕塑展《雕塑家的舞蹈》2026年12月23日 · 2026年12月28日忠北画廊（首尔特别市钟路区仁寺洞街41 · 1仁寺艺术中心2楼）",
       "ops": {
@@ -186821,7 +190045,7 @@
       "sourceType": "tour",
       "tags": [],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "进行中蔚州郡政府2026年第3届与残疾人共度的年末友谊时装秀活动期间丨2026年12月23日~2026年12月23日",
       "ops": {
@@ -187978,7 +191202,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "演出2026年铁幢杆圣诞颂歌节《千盏灯光，千人颂歌》2026年12月24日~2026年12月24日忠清北道厅多功能厅、城安街铁幢杆一带",
       "ops": {
@@ -189050,7 +192274,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "大邱演唱会 / 见面会",
       "ops": {
@@ -189080,7 +192304,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "金勇彬全国巡回演唱会“同行”大邱 2026年12月25日至26日城南 2027年1月9日至10日大田 2027年1月30日至31日",
       "ops": {
@@ -189200,7 +192424,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山演唱会 / 见面会",
       "ops": {
@@ -191529,7 +194753,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-10-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "大邱条款当代年终音乐会2026.12.26大邱Interbugo酒店会议厅",
       "ops": {
@@ -192140,7 +195364,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "高阳/大田/釜山金建茂巡回演唱会高阳 2026年12月26日大田 2027年1月23日釜山 2027年2月13日",
       "ops": {
@@ -194415,7 +197639,7 @@
       "sourceType": "tour",
       "tags": [],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "教育课程农耕合作文化中心# DIY右用木工 · 12/3【周四】开课日期~ 2026 · 12 · 26培训期2026 · 12 · 03 ~ 2027 · 02 · 18",
       "ops": {
@@ -194441,7 +197665,7 @@
       "sourceType": "tour",
       "tags": [],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "教育课程农民合作文化中心# Mr. Junie体育英语[5 · 7岁] · 12/7 [周一]开始日期~ 2026 · 12 · 26教育期2026 · 12 · 07 ~ 2027 · 02 · 15",
       "ops": {
@@ -194467,7 +197691,7 @@
       "sourceType": "tour",
       "tags": [],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "培训课程农农合作文化中心#国际咖啡联盟咖啡师认证1级【10次】AM · 12/12【周六】开课日期~ 2026 · 12 · 26培训期2026 · 12 · 12 ~ 2027 · 02 · 13",
       "ops": {
@@ -194493,7 +197717,7 @@
       "sourceType": "tour",
       "tags": [],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "教育课程农农合作文化中心#国际咖啡联盟咖啡师认证1级【10次】傍晚 · 12/10【周四】开课日期~ 2026 · 12 · 26培训期2026 · 12 · 10 ~ 2027 · 02 · 11",
       "ops": {
@@ -196365,6 +199589,35 @@
       }
     },
     {
+      "id": "37a6238bc79c",
+      "title": "Arte 艺术家钢琴音乐会",
+      "titleOriginal": "아르떼 아티스트 피아노 콘서트",
+      "category": "star",
+      "city": "光州",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0101&boper=view&bnum=10511",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "Arte 艺术家钢琴音乐会",
+      "ops": {
+        "score": 3,
+        "hot": false,
+        "reasons": [
+          "追星事件",
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
+        "categoryVersion": 5
+      }
+    },
+    {
       "id": "7a68cbbd296e",
       "title": "前往预订信息",
       "titleOriginal": "예매정보 바로가기",
@@ -196389,6 +199642,34 @@
           "中国直飞城市"
         ],
         "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "7307519c7ee7",
+      "title": "(点击预览)",
+      "titleOriginal": "상세보기",
+      "category": "local",
+      "city": "光州",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "venue": "",
+      "address": "光州, South Korea",
+      "sourceName": "光州艺术殿堂",
+      "sourceUrl": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0101&boper=view&bnum=10511",
+      "sourceType": "culture",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "(点击预览)",
+      "ops": {
+        "score": 1,
+        "hot": false,
+        "reasons": [
+          "近期新增"
+        ],
+        "accessNote": "默认按邻近务安机场判断，不直接加直飞分",
         "categoryVersion": 5
       }
     },
@@ -197160,7 +200441,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "2026年Kim Na · young音乐会“Na”在...",
       "ops": {
@@ -197216,7 +200497,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "(点击预览)",
       "ops": {
@@ -197298,7 +200579,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山演唱会 / 见面会",
       "ops": {
@@ -197388,7 +200669,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "孙彬雅演唱会《The Live》釜山站 2027 年 1 月 9 日 大田站 2027 年 1 月 30 日",
       "ops": {
@@ -199198,7 +202479,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山特色活动",
       "ops": {
@@ -199227,7 +202508,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "全国巡演《我们的抒情歌》2釜山 2027年1月23日昌原 2027年1月30日大邱 2027年2月13日",
       "ops": {
@@ -199256,7 +202537,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "议政府釜山/安山",
       "ops": {
@@ -199314,7 +202595,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "京畿道/仁川",
       "ops": {
@@ -199343,7 +202624,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "大田/忠清/江原",
       "ops": {
@@ -199372,7 +202653,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "釜山/大邱/蔚山/庆尚",
       "ops": {
@@ -199401,7 +202682,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "光州/全罗",
       "ops": {
@@ -199430,7 +202711,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "高级搜索",
       "ops": {
@@ -199459,7 +202740,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "按周排名顺序",
       "ops": {
@@ -199488,7 +202769,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "按新品顺序",
       "ops": {
@@ -199517,7 +202798,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "按即将结束的顺序",
       "ops": {
@@ -199546,7 +202827,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "按商品名称排序",
       "ops": {
@@ -199575,7 +202856,7 @@
       "sourceType": "ticket",
       "tags": [],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "选择演出日期",
       "ops": {
@@ -199584,6 +202865,36 @@
         "reasons": [
           "中国直飞城市",
           "主流票务平台"
+        ],
+        "accessNote": "中国直飞配置：是（建议定期核验航季）",
+        "categoryVersion": 5
+      }
+    },
+    {
+      "id": "0781949e1ee3",
+      "title": "大邱/大田/釜山两座城市的精彩故事大邱 2027年2月27日至28日大田 2027年3月6日至7日釜山 2027年3月13日至14日",
+      "titleOriginal": "대구/대전/부산두 도시이야기대구 2027.02.27~28대전 2027.03.06~07부산 2027.03.13~14",
+      "category": "local",
+      "city": "釜山",
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-27",
+      "venue": "",
+      "address": "釜山, South Korea",
+      "sourceName": "YES24 Ticket 地区演出",
+      "sourceUrl": "https://ticket.yes24.com/New/Genre/GenreBridge.aspx?genre=15457&id=1610",
+      "sourceType": "ticket",
+      "tags": [],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "isNew": true,
+      "titleZh": "大邱/大田/釜山两座城市的精彩故事大邱 2027年2月27日至28日大田 2027年3月6日至7日釜山 2027年3月13日至14日",
+      "ops": {
+        "score": 4,
+        "hot": true,
+        "reasons": [
+          "中国直飞城市",
+          "主流票务平台",
+          "近期新增"
         ],
         "accessNote": "中国直飞配置：是（建议定期核验航季）",
         "categoryVersion": 5
@@ -199604,7 +202915,7 @@
       "sourceType": "culture",
       "tags": [],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "isNew": false,
       "titleZh": "演出《爱上吉卜力：吉卜力电影音乐会 2027》 · 清州2027年3月21日 · 2027年3月21日清州艺术厅",
       "ops": {
